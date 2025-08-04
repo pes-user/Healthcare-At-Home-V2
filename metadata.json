@@ -1,0 +1,5 @@
+{
+  "name": "HealthPoint Booking Platform",
+  "description": "A comprehensive platform for patients to book medical services, for providers to manage their schedules, and for administrators to oversee operations and recruitment.",
+  "requestFramePermissions": []
+}
